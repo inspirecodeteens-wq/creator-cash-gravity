@@ -1,0 +1,37 @@
+project_id = "jvrrvjtcgwtmzqtlujyb"
+
+[functions.admin-manage-user]
+verify_jwt = false
+
+[functions.generate-thumbnail]
+verify_jwt = false
+
+[functions.niche-analysis]
+verify_jwt = false
+
+[functions.generate-ebook]
+verify_jwt = false
+
+[functions.process-shorts]
+verify_jwt = false
+
+[functions.admin-chat]
+verify_jwt = false
+
+[functions.content-planner]
+verify_jwt = false
+
+[functions.validate-market]
+verify_jwt = false
+
+[functions.generate-offer]
+verify_jwt = false
+
+[functions.generate-traffic]
+verify_jwt = false
+
+[functions.generate-roadmap]
+verify_jwt = false
+
+[functions.generate-presell]
+verify_jwt = false

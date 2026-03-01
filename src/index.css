@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 27% 98%;
+    --foreground: 220 28% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 28% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 28% 15%;
+
+    --primary: 234 100% 68%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 33% 93%;
+    --secondary-foreground: 220 28% 15%;
+
+    --muted: 220 33% 96%;
+    --muted-foreground: 220 15% 50%;
+
+    --accent: 256 100% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 33% 93%;
+    --input: 220 33% 91%;
+    --ring: 234 100% 68%;
+
+    --radius: 0.75rem;
+
+    --gradient-start: 256 100% 65%;
+    --gradient-end: 216 100% 61%;
+    --gradient-mid: 291 64% 42%;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 220 28% 15%;
+    --sidebar-primary: 234 100% 68%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 234 100% 97%;
+    --sidebar-accent-foreground: 234 100% 68%;
+    --sidebar-border: 220 33% 93%;
+    --sidebar-ring: 234 100% 68%;
+
+    --shadow-soft: 0 10px 25px rgba(0, 0, 0, 0.05);
+    --shadow-glow: 0 8px 30px rgba(91, 108, 255, 0.15);
+
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  .dark {
+    --background: 225 42% 8%;
+    --foreground: 0 0% 100%;
+
+    --card: 228 39% 13%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 228 39% 13%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 234 100% 68%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 224 36% 19%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 224 36% 19%;
+    --muted-foreground: 220 20% 65%;
+
+    --accent: 256 100% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 224 36% 19%;
+    --input: 224 36% 19%;
+    --ring: 234 100% 68%;
+
+    --sidebar-background: 228 39% 13%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 234 100% 68%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 224 36% 19%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 224 36% 19%;
+    --sidebar-ring: 234 100% 68%;
+
+    --shadow-soft: 0 10px 25px rgba(0, 0, 0, 0.3);
+    --shadow-glow: 0 8px 30px rgba(124, 77, 255, 0.2);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: linear-gradient(135deg, hsl(256 100% 65%), hsl(216 100% 61%));
+  }
+  .gradient-primary-full {
+    background: linear-gradient(135deg, hsl(256 100% 65%), hsl(291 64% 42%), hsl(216 100% 61%));
+  }
+  .gradient-text {
+    background: linear-gradient(135deg, hsl(256 100% 65%), hsl(216 100% 61%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  .glass {
+    backdrop-filter: blur(12px);
+    background: hsl(var(--card) / 0.8);
+  }
+}
